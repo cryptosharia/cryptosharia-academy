@@ -1,0 +1,33 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../cryptosharia-admin"
+		},
+		{
+			"path": "../cryptosharia-api"
+		},
+		{
+			"path": "../cryptosharia-keuangan"
+		},
+		{
+			"path": "../cryptosharia-keuangan-org"
+		},
+		{
+			"path": "../cryptosharia-learning"
+		},
+		{
+			"path": "../cryptosharia-media"
+		},
+		{
+			"path": "../cryptosharia-profile"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"*.css": "tailwindcss"
+		}
+	}
+}
